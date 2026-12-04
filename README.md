@@ -2,6 +2,14 @@
   <img src="./assets/banner.svg" alt="YOOODLEEE" width="720"/>
 </p>
 
+```text
+[    0.000000] yooodleee: booting profile v2026.12 ...
+[    0.000137] mounting /backend /systems /devops /ai /experiments ........ ok
+[    0.004201] loading philosophy ......................................... ok
+[    0.013370] resolving dependency: coffee ............................... ok
+[    0.042000] all systems nominal. dropping to shell.
+```
+
 <div align="center">
 
 ```bash
@@ -14,23 +22,55 @@ drwxr-xr-x  ai/
 drwxr-xr-x  experiments/
 
 -rw-r--r--  README.md
--rw-r--r--  philosophy
+-r--r--r--  philosophy
 -rwxr-xr-x  build.sh
+-rw-------  .secrets        # nice try
 ```
 
 </div>
 
 ---
 
-### `$ cat philosophy`
+### `$ neofetch`
 
 ```text
-understand > implement > measure > iterate
+   ██╗   ██╗        yooodleee@github
+   ╚██╗ ██╔╝        ----------------
+    ╚████╔╝         OS       Linux · macOS · Windows
+     ╚██╔╝          Shell    zsh · bash · fish
+      ██║           Editor   nvim · helix · vim · IntelliJ
+      ╚═╝           Langs    Java · Python · Go · Rust · TypeScript
+                    Infra    Docker · AWS · Terraform · Cloudflare
+   ● ● ● ● ● ●      VCS      git · jj
+                    Uptime   since <YYYY>
+```
 
-observe before guessing
-reproduce before fixing
-automate before repeating
-document the why
+---
+
+### `$ man yooodleee`
+
+```text
+YOOODLEEE(1)                 User Commands                 YOOODLEEE(1)
+
+NAME
+       yooodleee - builds backends, breaks systems, fixes them again
+
+SYNOPSIS
+       yooodleee [--understand] [--implement] [--measure] [--iterate]
+
+DESCRIPTION
+       Observes before guessing.
+       Reproduces before fixing.
+       Automates before repeating.
+       Documents the why.
+
+BUGS
+       Opens more terminal tabs than RAM allows.
+
+SEE ALSO
+       git(1), vim(1), coffee(7)
+
+yooodleee 2026.12                December 2026                YOOODLEEE(1)
 ```
 
 ---
@@ -182,30 +222,33 @@ document the why
   </tbody>
 </table>
 
-```text
-11 directories, 55 entries
+```bash
+$ ls ~/toolchain | wc -l
+11
+$ find ~/toolchain -type f | wc -l
+55
 ```
 
 ---
 
-### `$ ./build.sh`
+### `$ make all`
 
 ```text
-[+] design
-[+] build
-[+] test
-[+] deploy
-[+] observe
-[+] debug
-[+] repeat
+[1/7] design   ............................ ok   (0.42s)
+[2/7] build    ............................ ok   (1.37s)
+[3/7] test     ............................ ok   (3.14s)
+[4/7] deploy   ............................ ok   (2.71s)
+[5/7] observe  ............................ ok   (∞)
+[6/7] debug    ............................ ok   (it depends)
+[7/7] repeat   ............................ goto 1
 
-0 errors.
-∞ iterations remaining.
+BUILD SUCCESSFUL
+0 errors, 0 warnings (that we know of).
 ```
 
 ---
 
-### `$ git log --graph --all`
+### `$ git log --graph --oneline --all | snake`
 
 <p align="center">
   <picture>
@@ -217,12 +260,42 @@ document the why
 
 ---
 
+### `$ systemctl status yooodleee`
+
+```text
+● yooodleee.service - Curious Engineer Daemon
+     Loaded: loaded (/home/yooodleee/.config/life.service; enabled)
+     Active: active (building) since <YYYY-MM-DD>
+   Main PID: 1337 (coffee)
+      Tasks: ∞ (limit: none)
+     Memory: 99.9% (browser tabs)
+
+Dec 04 23:40 github yooodleee[1337]: still building...
+```
+
+<details>
+<summary><code>$ sudo hire yooodleee</code></summary>
+
+```text
+[sudo] password for recruiter: ********
+
+Access granted.
+Opening channel → <your-email@example.com>
+```
+
+</details>
+
+<!--
+  $ cat /dev/urandom | grep "easter egg"
+  you found it. 👾
+-->
+
 <div align="center">
 
 ```bash
-yooodleee@github:~$ echo $STATUS
-
-BUILDING...
+yooodleee@github:~$ exit
+logout
+Connection to github.com closed.
 ```
 
 </div>
